@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: retail-ai-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: retail-ai
+  template:
+    metadata:
+      labels:
+        app: retail-ai
+    spec:
+      containers:
+      - name: retail-ai
+        image: your-dockerhub-username/retail-ai
+        ports:
+        - containerPort: 8000

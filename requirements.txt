@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-community
+langchain-openai
+chromadb
+pymupdf
+pdfplumber
+python-dotenv
+pandas
+openai
+tiktoken
